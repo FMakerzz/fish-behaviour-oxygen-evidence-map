@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the following metadata."
+title: "Evidence dataset for digital fish-behaviour sensing in intensive aquaculture"
+type: dataset
+authors:
+  - family-names: Fan
+    given-names: Hao
+  - family-names: Lei
+    given-names: Xiang
+  - family-names: Song
+    given-names: Rui
+  - family-names: Wan
+    given-names: Peng
+  - family-names: Zhu
+    given-names: Ming
+  - family-names: Guo
+    given-names: Chang
+  - family-names: Wang
+    given-names: Deqing
+version: "1.0.0"
+date-released: "2026-12-11"
+url: "https://github.com/FMakerzz/fish-behaviour-oxygen-evidence-map"
+repository-code: "https://github.com/FMakerzz/fish-behaviour-oxygen-evidence-map"
+keywords:
+  - fish behaviour
+  - dissolved oxygen
+  - intensive aquaculture
+  - evidence synthesis
+  - systematic mapping
